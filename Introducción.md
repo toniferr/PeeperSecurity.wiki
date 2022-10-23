@@ -10,10 +10,10 @@ En ocasiones se llama control de acceso a la autorización.
 
 Spring Security proporciona un interfaz, **AuthenticationManager**, que implementa el patrón estrategia.
 
-_public interface AuthenticationManager {_
- _Authentication authenticate(Authentication authentication)_
- _throws AuthenticationException;_
-_}_
+`public interface AuthenticationManager {`
+ `Authentication authenticate(Authentication authentication)`
+ `throws AuthenticationException;`
+`}`
 
 Un AuthenticationManager puede hacer tres cosas con su único método:
 
