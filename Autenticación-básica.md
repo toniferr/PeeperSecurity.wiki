@@ -1,7 +1,7 @@
-No está pensado para canales públicos
-Las credenciales se envían en Base64 (no es un cifrado, solo una codificación).
-Si trabajamos con HTTP, “cualquiera” las podría descifrar.
-No obliga al uso de cookies ni de formularios de acceso. 
+* No está pensado para canales públicos
+* Las credenciales se envían en Base64 (no es un cifrado, solo una codificación).
+* Si trabajamos con HTTP, “cualquiera” las podría descifrar.
+* No obliga al uso de cookies ni de formularios de acceso. 
 
 # Autenticación: lado cliente 
 * Se utiliza el encabezado Authorization
