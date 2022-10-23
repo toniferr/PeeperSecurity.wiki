@@ -12,9 +12,7 @@ Spring Security proporciona un interfaz, **AuthenticationManager**, que implemen
 
 `public interface AuthenticationManager {`
 
- `Authentication authenticate(Authentication authentication)`
-
- `throws AuthenticationException;`
+ `Authentication authenticate(Authentication authentication)` `throws AuthenticationException;`
 
 `}`
 
