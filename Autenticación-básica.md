@@ -6,9 +6,9 @@ No obliga al uso de cookies ni de formularios de acceso.
 # Autenticación: lado cliente 
 * Se utiliza el encabezado Authorization
 * La cabecera se construye siguiendo estos pasos
-** Se concatenan nombredeusuario, :, y constraseña 
-** La cadena se codifica en Base64
-** el método de autorización es Basic, seguido de un espacio.
+  * Se concatenan nombredeusuario, :, y constraseña 
+  * La cadena se codifica en Base64
+  * el método de autorización es Basic, seguido de un espacio.
 * Un ejemplo sería Authorization: Basic dXNlcjoxMjM0 siendo las credenciales user y 1234.
 
 # Autenticación: respuesta del servidor
@@ -16,7 +16,7 @@ No obliga al uso de cookies ni de formularios de acceso.
 * Si la autenticación tiene éxito, se devuelve el recurso solicitado
 * Si no, se debe devolver un código 401 No autorizado
 * La respuesta incluirá además 
-** Una cabecera WWW-Authenticate WWW-Authenticate: Basic realm="TheRealm" 
+  * Una cabecera WWW-Authenticate WWW-Authenticate: Basic realm="TheRealm" 
 
 # AuthenticationEntryPoint
 
