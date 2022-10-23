@@ -31,6 +31,10 @@
 * Almacena la información que posteriormente será encapsulada en un objeto de tipo Authentication.
 * Las implementaciones de esta interfaz deben verificar bien cada método, para saber qué atributos no deben ser nulos.
 * Es implementado por la clase org.springframework.security.core.userdetails.User. 
+* A menudo hay cierta confusión al respecto UserDetailsService.
+* Es puramente un DAO para datos de usuario y no realiza otra función que no sea suministrar esos datos a otros componentes dentro del framework.
+* En particular, no autentica al usuario, lo que sí hace  AuthenticationManager.
+* En muchos casos, tiene más sentido implementar AuthenticationProvider directamente si se necesita un proceso de autenticación personalizado. 
 
 # User
 
