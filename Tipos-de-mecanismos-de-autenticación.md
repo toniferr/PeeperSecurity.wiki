@@ -17,7 +17,7 @@
 # OAuth 2.0
 
 * Estándar abierto para la autorización de APIs.
-* Permite compartir información entre sitios sin compartir de la identidad.
+* Permite compartir información entre sitios sin compartir la identidad.
 * Mecanismo utilizado por grandes compañías, como Google, Facebook, Microsoft, Twitter y Github.
 * Implementa diferentes flujos de autenticación: authorization code flow, resource owner password credential flow, implicit flow, ... 
 * Se definen varios roles (Dueño del recurso, Cliente, Servidor de recursos protegidos Y Servidor de autorización)
